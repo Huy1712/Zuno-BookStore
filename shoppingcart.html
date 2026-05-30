@@ -1,0 +1,486 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Giỏ Hàng - Z-BookStore</title>
+    <link rel="stylesheet" href="./style/style.css" />
+    <link rel="stylesheet" href="./style/StyleCart.css" />
+    <link rel="stylesheet" href="./style/productStyle.css" />
+    <link rel="stylesheet" href="./style/styleMobile.css" />
+    <script
+      src="https://kit.fontawesome.com/69ca47d384.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+
+  <body>
+    <!----------------------------------------------------------->
+    <!-- MOBILE -->
+    <!----------------------------------------------------------->
+
+    <!-- Overlay -->
+    <div
+      class="mobile-menu-overlay"
+      id="mobileOverlay"
+      onclick="closeMobileMenu()"
+    ></div>
+
+    <!-- Drawer Danh Mục -->
+    <div class="mobile-menu-drawer" id="mobileDrawer">
+      <div class="drawer-header">
+        <span>Danh Mục</span>
+        <button class="drawer-close">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <ul>
+        <li><a href="./baitap.html">Bài Tập Lab</a></li>
+        <li><a href="./Product.html">Light Novel Nhật</a></li>
+        <li><a href="./Product.html">Light Novel Hàn (Web Novel)</a></li>
+        <li><a href="./Product.html">Light Novel Trung</a></li>
+        <li><a href="./Product.html">Manga / Comic</a></li>
+        <li><a href="./Product.html">Novel Việt Nam</a></li>
+        <li><a href="./Product.html">Artbook & Fanbook</a></li>
+        <li><a href="./Product.html">Đặt Trước 2025</a></li>
+        <li><a href="./Product.html">Đặt Trước 2026</a></li>
+        <li><a href="./Product.html">Bookmark & Phụ Kiện Sách</a></li>
+        <li><a href="./Product.html">Hộp Bảo Quản Sách</a></li>
+        <li><a href="./Product.html">Goods & Merchandise</a></li>
+        <li><a href="./Product.html">Flash Sale!!!</a></li>
+        <li><a href="./Product.html">Mã Giảm Giá</a></li>
+      </ul>
+    </div>
+
+    <!-- Mobile đăng nhập đăng ký khi click -->
+    <div class="mobile-account-dropdown" id="mobileAccountDropdown">
+      <a href="login.html"
+        ><i class="fa-solid fa-right-to-bracket"></i> Đăng Nhập</a
+      >
+      <a href="register.html"><i class="fa-solid fa-user-plus"></i> Đăng Ký</a>
+    </div>
+
+    <!-- Bottom Nav -->
+    <nav class="mobile-bottom-nav">
+      <a href="index.html" class="nav-item">
+        <i class="fa-solid fa-house"></i>
+        <span>Trang chủ</span>
+      </a>
+      <a href="#" class="nav-item" data-action="menu">
+        <i class="fa-solid fa-bars"></i>
+        <span>Danh mục</span>
+      </a>
+      <a href="lienhe.html" class="nav-item">
+        <i class="fa-solid fa-phone"></i>
+        <span>Liên hệ</span>
+      </a>
+      <a href="./login.html" class="nav-item">
+        <i class="fa-solid fa-user"></i>
+        <span>Tài khoản</span>
+      </a>
+      <a href="./shoppingcart.html" class="nav-item active">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span>Giỏ hàng</span>
+      </a>
+    </nav>
+
+    <!----------------------------------------------------------->
+    <!-- DESKTOP - HEADER -->
+    <!----------------------------------------------------------->
+
+    <header class="header">
+      <!-- TẦNG 1: Logo + Search + Hotline + Icons -->
+      <div class="header-top">
+        <div class="header-top-inner">
+          <!-- Logo -->
+          <div class="logo-container">
+            <a href="index.html" class="logo">
+              <img src="./images/Z_Bookstore_Logo.png" alt="Z-Logo" />
+              <span class="logo-text">Z-BookStore</span>
+            </a>
+          </div>
+
+          <!-- Search -->
+          <div class="search-container">
+            <input
+              type="text"
+              class="search"
+              placeholder="Tìm tên sách, tác giả, thể loại..."
+            />
+            <button class="search-btn">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+          </div>
+
+          <!-- Hotline -->
+          <div class="hotline-group">
+            <div class="hotline-item">
+              <i class="fa-solid fa-headset"></i>
+              <div>
+                <span>Hotline CS1:</span>
+                <strong>0817.050.628</strong>
+              </div>
+            </div>
+            <div class="hotline-item">
+              <i class="fa-solid fa-headset"></i>
+              <div>
+                <span>Hotline CS2:</span>
+                <strong>0758.8149.205</strong>
+              </div>
+            </div>
+            <div class="hotline-item">
+              <i class="fa-solid fa-store"></i>
+              <div>
+                <span
+                  ><strong
+                    ><a href="lienhe.html">Hệ Thống Cửa Hàng</a></strong
+                  ></span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- User + Cart -->
+          <div class="user-ShoppingCart">
+            <div class="dropdown-user">
+              <button class="icon-btn" id="btn-user">
+                <i class="fas fa-user"></i>
+              </button>
+              <div class="dropdown-menu" id="user-menu">
+                <a href="login.html"
+                  ><i class="fa-solid fa-right-to-bracket"></i>Đăng Nhập</a
+                >
+                <a href="register.html"
+                  ><i class="fa-solid fa-user-plus"></i>Đăng Ký</a
+                >
+              </div>
+            </div>
+            <button
+              class="icon-btn cart-btn"
+              aria-label="Giỏ hàng"
+              onclick="window.location.href = './shoppingcart.html'"
+            >
+              <i class="fas fa-shopping-cart"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- TẦNG 2: Navigation Menu -->
+      <div class="header-nav">
+        <div class="header-nav-inner">
+          <nav>
+            <ul class="menu">
+              <li><a href="index.html">Trang Chủ</a></li>
+
+              <li>
+                <a href="#"
+                  >Light Novel <i class="fa-solid fa-chevron-down"></i
+                ></a>
+                <ul class="submenu">
+                  <li class="has-sub">
+                    <a href="#"
+                      >Nhật Bản <i class="fa-solid fa-chevron-right"></i
+                    ></a>
+                    <ul class="submenu-right">
+                      <li><a href="./Product.html">Sword Art Online</a></li>
+                      <li><a href="./Product.html">Re:Zero</a></li>
+                      <li><a href="./Product.html">Overlord</a></li>
+                      <li>
+                        <a href="./Product.html">Classroom of the Elite</a>
+                      </li>
+                      <li><a href="./Product.html">Mushoku Tensei</a></li>
+                      <li><a href="./Product.html">Xem Tất Cả</a></li>
+                    </ul>
+                  </li>
+                  <li class="has-sub">
+                    <a href="#"
+                      >Hàn Quốc (Web Novel)
+                      <i class="fa-solid fa-chevron-right"></i
+                    ></a>
+                    <ul class="submenu-right">
+                      <li><a href="./Product.html">Solo Leveling</a></li>
+                      <li><a href="./Product.html">Omniscient Reader</a></li>
+                      <li>
+                        <a href="./Product.html">The Beginning After The End</a>
+                      </li>
+                      <li><a href="./Product.html">Xem Tất Cả</a></li>
+                    </ul>
+                  </li>
+                  <li class="has-sub">
+                    <a href="#"
+                      >Trung Quốc <i class="fa-solid fa-chevron-right"></i
+                    ></a>
+                    <ul class="submenu-right">
+                      <li><a href="./Product.html">Đấu Phá Thương Khung</a></li>
+                      <li><a href="./Product.html">Tru Tiên</a></li>
+                      <li><a href="./Product.html">Xem Tất Cả</a></li>
+                    </ul>
+                  </li>
+                  <li><a href="./Product.html">Sắp Ra Mắt</a></li>
+                </ul>
+              </li>
+
+              <li>
+                <a href="./Product.html"
+                  >Manga / Artbook <i class="fa-solid fa-chevron-down"></i
+                ></a>
+                <ul class="submenu">
+                  <li class="has-sub">
+                    <a href="./Product.html"
+                      >Manga Nhật <i class="fa-solid fa-chevron-right"></i
+                    ></a>
+                    <ul class="submenu-right">
+                      <li><a href="./Product.html">Shounen</a></li>
+                      <li><a href="./Product.html">Shoujo</a></li>
+                      <li><a href="./Product.html">Seinen</a></li>
+                      <li><a href="./Product.html">Isekai</a></li>
+                    </ul>
+                  </li>
+                  <li class="has-sub">
+                    <a href="./Product.html"
+                      >Artbook & Fanbook
+                      <i class="fa-solid fa-chevron-right"></i
+                    ></a>
+                    <ul class="submenu-right">
+                      <li><a href="./Product.html">Official Artbook</a></li>
+                      <li><a href="./Product.html">Character Guide</a></li>
+                      <li><a href="./Product.html">Fan-Made Doujin</a></li>
+                    </ul>
+                  </li>
+                  <li><a href="./Product.html">Novel Việt Nam</a></li>
+                </ul>
+              </li>
+
+              <li>
+                <a href="./Product.html"
+                  >Khuyến Mãi <i class="fa-solid fa-chevron-down"></i
+                ></a>
+                <ul class="submenu">
+                  <li><a href="./Product.html">Flash Sale!!!</a></li>
+                  <li><a href="./Product.html">Mã Giảm Giá</a></li>
+                  <li><a href="./Product.html">Combo Tiết Kiệm</a></li>
+                </ul>
+              </li>
+
+              <li>
+                <a href="#"
+                  >Đặt Trước <i class="fa-solid fa-chevron-down"></i
+                ></a>
+                <ul class="submenu">
+                  <li><a href="./Product.html">Phát Hành 2025</a></li>
+                  <li><a href="./Product.html">Phát Hành 2026</a></li>
+                  <li><a href="./Product.html">Phát Hành 2027</a></li>
+                </ul>
+              </li>
+
+              <li>
+                <a href="./Tutorial.html"
+                  >Hướng Dẫn <i class="fa-solid fa-chevron-down"></i
+                ></a>
+                <ul class="submenu">
+                  <li><a href="./Tutorial.html">Hướng Dẫn Mua Hàng</a></li>
+                  <li><a href="./Tutorial.html">Hướng Dẫn Tra Cứu Đơn</a></li>
+                  <li><a href="./Tutorial.html">Hướng Dẫn Đặt Trước</a></li>
+                  <li><a href="./Tutorial.html">Câu Hỏi Thường Gặp</a></li>
+                </ul>
+              </li>
+
+              <li>
+                <a href="#">Tin Tức <i class="fa-solid fa-chevron-down"></i></a>
+                <ul class="submenu">
+                  <li><a href="./news.html">Tin Tức Light Novel</a></li>
+                  <li><a href="./news.html">Sách Mới Ra Mắt</a></li>
+                  <li><a href="./news.html">Review Sách</a></li>
+                </ul>
+              </li>
+
+              <li><a href="lienhe.html">Liên Hệ</a></li>
+
+              <li>
+                <a href="#">Khác <i class="fa-solid fa-chevron-down"></i></a>
+                <ul class="submenu">
+                  <li><a href="./Tutorial.html">Tra Cứu Đơn Hàng</a></li>
+                  <li><a href="./Tutorial.html">Chính Sách Đổi Trả</a></li>
+                  <li><a href="./baitap.html">Bài Tập Lab</a></li>
+                </ul>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <!------------------------------------------------------------>
+    <!-- MAIN -->
+    <!------------------------------------------------------------>
+
+    <main>
+      <div class="cart-wrapper">
+        <div class="cart-left">
+          <h2 style="margin-bottom: 16px">
+            <i
+              class="fa-solid fa-book-open"
+              style="color: #87ceeb; margin-right: 8px"
+            ></i>
+            Giỏ sách của bạn
+          </h2>
+          <div id="cart-items"></div>
+        </div>
+
+        <div class="cart-right">
+          <div class="total-box">
+            <p>TỔNG CỘNG</p>
+            <h2 id="total-price">0đ</h2>
+          </div>
+          <button class="checkout-btn">THANH TOÁN</button>
+        </div>
+      </div>
+    </main>
+
+    <!------------------------------------------------------------>
+    <!-- FOOTER -->
+    <!------------------------------------------------------------>
+    <footer>
+      <div class="footer-main">
+        <div class="footer-col">
+          <h4>Giới thiệu về Z-BookStore</h4>
+          <ul>
+            <li><a href="#">Giới thiệu</a></li>
+            <li><a href="#">Liên hệ hợp tác</a></li>
+            <li><a href="#">Tin tức sách</a></li>
+            <li><a href="#">Tuyển dụng</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Hỗ trợ khách hàng</h4>
+          <ul>
+            <li><a href="#">Tra cứu đơn hàng</a></li>
+            <li><a href="#">Hướng dẫn mua hàng</a></li>
+            <li><a href="#">Hướng dẫn thanh toán</a></li>
+            <li><a href="#">Hướng dẫn đặt trước (Pre-order)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Chính sách</h4>
+          <ul>
+            <li><a href="#">Quy định chung</a></li>
+            <li><a href="#">Chính sách vận chuyển</a></li>
+            <li><a href="#">Chính sách bảo mật</a></li>
+            <li><a href="#">Chính sách kiểm hàng</a></li>
+            <li><a href="#">Chính sách đổi trả</a></li>
+            <li><a href="#">Chính sách thanh toán</a></li>
+            <li><a href="#">Chính sách Pre-order</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Thông tin khuyến mãi</h4>
+          <ul>
+            <li><a href="#">Khuyến mãi đang diễn ra</a></li>
+            <li><a href="#">Combo tiết kiệm</a></li>
+            <li><a href="#">Sách mới ra mắt</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <hr class="footer-KeNgang" />
+
+      <div class="footer-bottom">
+        <div class="footer-contact">
+          <h4>Thông tin liên hệ</h4>
+          <p>
+            <strong>CƠ SỞ 1:</strong> 192 Cao Lỗ - Phường Chánh Hưng - TP.HCM
+          </p>
+          <p>
+            <strong>CƠ SỞ 2:</strong> 180 Cao Lỗ - Phường Chánh Hưng - TP.HCM
+          </p>
+          <p>
+            Email:
+            <a href="mailto:z-bookstore.vn@gmail.com"
+              >z-bookstore.vn@gmail.com</a
+            >
+          </p>
+          <p><strong>Hotline 1:</strong> 0817.050.628</p>
+          <p><strong>Hotline 2:</strong> 0758.8149.205</p>
+        </div>
+
+        <div class="footer-social">
+          <h4>Kết nối với chúng tôi</h4>
+          <div class="social-icons">
+            <a
+              href="https://www.facebook.com/TranLeGiaHuy.Zuno/"
+              class="facebook"
+              aria-label="Facebook"
+            >
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a
+              href="https://x.com/Kibishikitai"
+              class="twitter"
+              aria-label="Twitter"
+            >
+              <i class="fa-brands fa-x-twitter"></i>
+            </a>
+            <a
+              href="https://www.instagram.com/zuno1712/"
+              class="instagram"
+              aria-label="Instagram"
+            >
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a
+              href="https://www.youtube.com/@Zuno1712"
+              class="youtube"
+              aria-label="YouTube"
+            >
+              <i class="fab fa-youtube"></i>
+            </a>
+            <a
+              href="https://shopee.sg/user/account/profile"
+              class="shopee"
+              aria-label="Shopee"
+            >
+              <i class="fas fa-store"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-business">
+          <div class="footer-business-inner">
+            <img
+              src="./images/Z_Bookstore_Logo.png"
+              alt="Z-BookStore Logo"
+              class="footer-business-logo"
+            />
+            <div class="footer-business-info">
+              <h4>HỘ KINH DOANH Z-BOOKSTORE</h4>
+              <ul>
+                <li>
+                  GIẤY CHỨNG NHẬN ĐĂNG KÝ HỘ KINH DOANH<br />Số 01K8035445 cấp
+                  ngày 18/10/2024<br />Tại UBND QUẬN NAM TỪ LIÊM
+                </li>
+                <li>MST: 8717131113</li>
+              </ul>
+            </div>
+          </div>
+          <div class="footer-certified">
+            <img
+              src="./images/Thông Báo bộ.jpg"
+              alt="Đã thông báo Bộ Công Thương"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-copyright">
+        Bản quyền thuộc về Z-BookStore © 2025 — Open a World of Stories
+      </div>
+    </footer>
+
+    <script src="./js/product.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>

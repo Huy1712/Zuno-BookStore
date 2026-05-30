@@ -1,0 +1,767 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hướng Dẫn & Chính Sách - Z-BookStore</title>
+    <link rel="stylesheet" href="./style/style.css" />
+    <link rel="stylesheet" href="./style/News&Tutorial.css" />
+    <link rel="stylesheet" href="./style/StyleCart.css" />
+    <link rel="stylesheet" href="./style/productStyle.css" />
+    <link rel="stylesheet" href="./style/styleMobile.css" />
+    <script
+      src="https://kit.fontawesome.com/69ca47d384.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+
+  <body>
+    <!----------------------------------------------------------->
+    <!-- MOBILE -->
+    <!----------------------------------------------------------->
+
+    <!-- Overlay -->
+    <div
+      class="mobile-menu-overlay"
+      id="mobileOverlay"
+      onclick="closeMobileMenu()"
+    ></div>
+
+    <!-- Drawer Danh Mục -->
+    <div class="mobile-menu-drawer" id="mobileDrawer">
+      <div class="drawer-header">
+        <span>Danh Mục</span>
+        <button class="drawer-close">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <ul>
+        <li><a href="./baitap.html">Bài Tập Lab</a></li>
+        <li><a href="./Product.html">Light Novel Nhật</a></li>
+        <li><a href="./Product.html">Light Novel Hàn (Web Novel)</a></li>
+        <li><a href="./Product.html">Light Novel Trung</a></li>
+        <li><a href="./Product.html">Manga / Comic</a></li>
+        <li><a href="./Product.html">Novel Việt Nam</a></li>
+        <li><a href="./Product.html">Artbook & Fanbook</a></li>
+        <li><a href="./Product.html">Đặt Trước 2025</a></li>
+        <li><a href="./Product.html">Đặt Trước 2026</a></li>
+        <li><a href="./Product.html">Bookmark & Phụ Kiện Sách</a></li>
+        <li><a href="./Product.html">Hộp Bảo Quản Sách</a></li>
+        <li><a href="./Product.html">Goods & Merchandise</a></li>
+        <li><a href="./Product.html">Flash Sale!!!</a></li>
+        <li><a href="./Product.html">Mã Giảm Giá</a></li>
+      </ul>
+    </div>
+
+    <!-- Mobile đăng nhập đăng ký khi click -->
+    <div class="mobile-account-dropdown" id="mobileAccountDropdown">
+      <a href="login.html"
+        ><i class="fa-solid fa-right-to-bracket"></i> Đăng Nhập</a
+      >
+      <a href="register.html"><i class="fa-solid fa-user-plus"></i> Đăng Ký</a>
+    </div>
+
+    <!-- Bottom Nav -->
+    <nav class="mobile-bottom-nav">
+      <a href="index.html" class="nav-item">
+        <i class="fa-solid fa-house"></i>
+        <span>Trang chủ</span>
+      </a>
+      <a href="#" class="nav-item" data-action="menu">
+        <i class="fa-solid fa-bars"></i>
+        <span>Danh mục</span>
+      </a>
+      <a href="lienhe.html" class="nav-item">
+        <i class="fa-solid fa-phone"></i>
+        <span>Liên hệ</span>
+      </a>
+      <a href="./login.html" class="nav-item">
+        <i class="fa-solid fa-user"></i>
+        <span>Tài khoản</span>
+      </a>
+      <a href="./shoppingcart.html" class="nav-item">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span>Giỏ hàng</span>
+      </a>
+    </nav>
+
+    <!----------------------------------------------------------->
+    <!-- DESKTOP - HEADER -->
+    <!----------------------------------------------------------->
+
+    <header class="header">
+      <!-- TẦNG 1: Logo + Search + Hotline + Icons -->
+      <div class="header-top">
+        <div class="header-top-inner">
+          <!-- Logo -->
+          <div class="logo-container">
+            <a href="index.html" class="logo">
+              <img src="./images/Z_Bookstore_Logo.png" alt="Z-Logo" />
+              <span class="logo-text">Z-BookStore</span>
+            </a>
+          </div>
+
+          <!-- Search -->
+          <div class="search-container">
+            <input
+              type="text"
+              class="search"
+              placeholder="Tìm tên sách, tác giả, thể loại..."
+            />
+            <button class="search-btn">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+          </div>
+
+          <!-- Hotline -->
+          <div class="hotline-group">
+            <div class="hotline-item">
+              <i class="fa-solid fa-headset"></i>
+              <div>
+                <span>Hotline CS1:</span>
+                <strong>0817.050.628</strong>
+              </div>
+            </div>
+            <div class="hotline-item">
+              <i class="fa-solid fa-headset"></i>
+              <div>
+                <span>Hotline CS2:</span>
+                <strong>0758.8149.205</strong>
+              </div>
+            </div>
+            <div class="hotline-item">
+              <i class="fa-solid fa-store"></i>
+              <div>
+                <span
+                  ><strong
+                    ><a href="lienhe.html">Hệ Thống Cửa Hàng</a></strong
+                  ></span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- User + Cart -->
+          <div class="user-ShoppingCart">
+            <div class="dropdown-user">
+              <button class="icon-btn" id="btn-user">
+                <i class="fas fa-user"></i>
+              </button>
+              <div class="dropdown-menu" id="user-menu">
+                <a href="login.html"
+                  ><i class="fa-solid fa-right-to-bracket"></i>Đăng Nhập</a
+                >
+                <a href="register.html"
+                  ><i class="fa-solid fa-user-plus"></i>Đăng Ký</a
+                >
+              </div>
+            </div>
+            <button
+              class="icon-btn cart-btn"
+              aria-label="Giỏ hàng"
+              onclick="window.location.href = './shoppingcart.html'"
+            >
+              <i class="fas fa-shopping-cart"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- TẦNG 2: Navigation Menu -->
+      <div class="header-nav">
+        <div class="header-nav-inner">
+          <nav>
+            <ul class="menu">
+              <li><a href="index.html">Trang Chủ</a></li>
+
+              <li>
+                <a href="#"
+                  >Light Novel <i class="fa-solid fa-chevron-down"></i
+                ></a>
+                <ul class="submenu">
+                  <li class="has-sub">
+                    <a href="#"
+                      >Nhật Bản <i class="fa-solid fa-chevron-right"></i
+                    ></a>
+                    <ul class="submenu-right">
+                      <li><a href="./Product.html">Sword Art Online</a></li>
+                      <li><a href="./Product.html">Re:Zero</a></li>
+                      <li><a href="./Product.html">Overlord</a></li>
+                      <li>
+                        <a href="./Product.html">Classroom of the Elite</a>
+                      </li>
+                      <li><a href="./Product.html">Mushoku Tensei</a></li>
+                      <li><a href="./Product.html">Xem Tất Cả</a></li>
+                    </ul>
+                  </li>
+                  <li class="has-sub">
+                    <a href="#"
+                      >Hàn Quốc (Web Novel)
+                      <i class="fa-solid fa-chevron-right"></i
+                    ></a>
+                    <ul class="submenu-right">
+                      <li><a href="./Product.html">Solo Leveling</a></li>
+                      <li><a href="./Product.html">Omniscient Reader</a></li>
+                      <li>
+                        <a href="./Product.html">The Beginning After The End</a>
+                      </li>
+                      <li><a href="./Product.html">Xem Tất Cả</a></li>
+                    </ul>
+                  </li>
+                  <li class="has-sub">
+                    <a href="#"
+                      >Trung Quốc <i class="fa-solid fa-chevron-right"></i
+                    ></a>
+                    <ul class="submenu-right">
+                      <li><a href="./Product.html">Đấu Phá Thương Khung</a></li>
+                      <li><a href="./Product.html">Tru Tiên</a></li>
+                      <li><a href="./Product.html">Xem Tất Cả</a></li>
+                    </ul>
+                  </li>
+                  <li><a href="./Product.html">Sắp Ra Mắt</a></li>
+                </ul>
+              </li>
+
+              <li>
+                <a href="./Product.html"
+                  >Manga / Artbook <i class="fa-solid fa-chevron-down"></i
+                ></a>
+                <ul class="submenu">
+                  <li class="has-sub">
+                    <a href="./Product.html"
+                      >Manga Nhật <i class="fa-solid fa-chevron-right"></i
+                    ></a>
+                    <ul class="submenu-right">
+                      <li><a href="./Product.html">Shounen</a></li>
+                      <li><a href="./Product.html">Shoujo</a></li>
+                      <li><a href="./Product.html">Seinen</a></li>
+                      <li><a href="./Product.html">Isekai</a></li>
+                    </ul>
+                  </li>
+                  <li class="has-sub">
+                    <a href="./Product.html"
+                      >Artbook & Fanbook
+                      <i class="fa-solid fa-chevron-right"></i
+                    ></a>
+                    <ul class="submenu-right">
+                      <li><a href="./Product.html">Official Artbook</a></li>
+                      <li><a href="./Product.html">Character Guide</a></li>
+                      <li><a href="./Product.html">Fan-Made Doujin</a></li>
+                    </ul>
+                  </li>
+                  <li><a href="./Product.html">Novel Việt Nam</a></li>
+                </ul>
+              </li>
+
+              <li>
+                <a href="./Product.html"
+                  >Khuyến Mãi <i class="fa-solid fa-chevron-down"></i
+                ></a>
+                <ul class="submenu">
+                  <li><a href="./Product.html">Flash Sale!!!</a></li>
+                  <li><a href="./Product.html">Mã Giảm Giá</a></li>
+                  <li><a href="./Product.html">Combo Tiết Kiệm</a></li>
+                </ul>
+              </li>
+
+              <li>
+                <a href="#"
+                  >Đặt Trước <i class="fa-solid fa-chevron-down"></i
+                ></a>
+                <ul class="submenu">
+                  <li><a href="./Product.html">Phát Hành 2025</a></li>
+                  <li><a href="./Product.html">Phát Hành 2026</a></li>
+                  <li><a href="./Product.html">Phát Hành 2027</a></li>
+                </ul>
+              </li>
+
+              <li>
+                <a href="./Tutorial.html"
+                  >Hướng Dẫn <i class="fa-solid fa-chevron-down"></i
+                ></a>
+                <ul class="submenu">
+                  <li><a href="./Tutorial.html">Hướng Dẫn Mua Hàng</a></li>
+                  <li><a href="./Tutorial.html">Hướng Dẫn Tra Cứu Đơn</a></li>
+                  <li><a href="./Tutorial.html">Hướng Dẫn Đặt Trước</a></li>
+                  <li><a href="./Tutorial.html">Câu Hỏi Thường Gặp</a></li>
+                </ul>
+              </li>
+
+              <li>
+                <a href="#">Tin Tức <i class="fa-solid fa-chevron-down"></i></a>
+                <ul class="submenu">
+                  <li><a href="./news.html">Tin Tức Light Novel</a></li>
+                  <li><a href="./news.html">Sách Mới Ra Mắt</a></li>
+                  <li><a href="./news.html">Review Sách</a></li>
+                </ul>
+              </li>
+
+              <li><a href="lienhe.html">Liên Hệ</a></li>
+
+              <li>
+                <a href="#">Khác <i class="fa-solid fa-chevron-down"></i></a>
+                <ul class="submenu">
+                  <li><a href="./Tutorial.html">Tra Cứu Đơn Hàng</a></li>
+                  <li><a href="./Tutorial.html">Chính Sách Đổi Trả</a></li>
+                  <li><a href="./baitap.html">Bài Tập Lab</a></li>
+                </ul>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <!------------------------------------------------------------>
+    <!-- MAIN -->
+    <!------------------------------------------------------------>
+
+    <main>
+      <!------------------------------------------------------------>
+      <!-- HƯỚNG DẪN MUA HÀNG -->
+      <!------------------------------------------------------------>
+
+      <div class="guide-page">
+        <div class="guide-container">
+          <div class="guide-title">
+            <h1>Hướng Dẫn Mua Sách</h1>
+            <p style="color: #555; margin-top: 8px">
+              Chỉ vài bước đơn giản để sở hữu cuốn sách yêu thích
+            </p>
+          </div>
+
+          <div class="guide-step">
+            <h2>
+              <i class="fa-solid fa-book-open"></i>
+              Bước 1: Tìm & chọn sách
+            </h2>
+            <p>
+              Duyệt qua danh mục Light Novel, Manga hoặc Artbook. Dùng thanh tìm
+              kiếm để tra theo tên tác giả, tên bộ sách hoặc thể loại. Nhấn vào
+              sản phẩm để xem thông tin chi tiết — số trang, nhà xuất bản, thể
+              loại và mô tả nội dung đầy đủ.
+            </p>
+          </div>
+
+          <div class="guide-step">
+            <h2>
+              <i class="fa-solid fa-cart-shopping"></i>
+              Bước 2: Thêm vào giỏ hàng
+            </h2>
+            <p>
+              Nhấn nút <strong>"Thêm vào giỏ hàng"</strong> sau khi đã chọn được
+              cuốn sách ưng ý. Bạn có thể tiếp tục mua thêm hoặc vào giỏ hàng để
+              kiểm tra toàn bộ đơn. Lưu ý: với sản phẩm
+              <strong>đặt trước (Pre-order)</strong>, vui lòng đọc kỹ ngày phát
+              hành dự kiến trước khi thêm vào giỏ.
+            </p>
+          </div>
+
+          <div class="guide-step">
+            <h2>
+              <i class="fa-solid fa-bag-shopping"></i>
+              Bước 3: Kiểm tra giỏ hàng
+            </h2>
+            <p>
+              Vào trang giỏ hàng để kiểm tra danh sách sách đã chọn, số lượng và
+              tổng tiền. Nếu có mã giảm giá hoặc đang trong chương trình combo
+              tiết kiệm, hệ thống sẽ tự động áp dụng ưu đãi. Đảm bảo thông tin
+              đơn hàng chính xác trước khi tiến hành thanh toán.
+            </p>
+          </div>
+
+          <div class="guide-step">
+            <h2>
+              <i class="fa-solid fa-credit-card"></i>
+              Bước 4: Thanh toán
+            </h2>
+            <p>
+              Nhập đầy đủ thông tin giao hàng (họ tên, số điện thoại, địa chỉ).
+              Chọn phương thức thanh toán:
+              <strong>COD (thanh toán khi nhận sách)</strong> hoặc
+              <strong>chuyển khoản ngân hàng</strong>. Sau khi xác nhận, bạn sẽ
+              nhận email và SMS thông báo đơn hàng thành công.
+            </p>
+          </div>
+
+          <div class="guide-step">
+            <h2>
+              <i class="fa-solid fa-truck"></i>
+              Bước 5: Nhận sách
+            </h2>
+            <p>
+              Sách được đóng gói cẩn thận với túi bọc bảo vệ chuyên dụng, tránh
+              cong bìa và ẩm ướt trong quá trình vận chuyển. Thời gian giao hàng
+              từ <strong>2 – 5 ngày làm việc</strong> tùy khu vực. Bạn có thể
+              tra cứu trạng thái đơn hàng bất kỳ lúc nào qua trang
+              <a href="./Tutorial.html" style="color: #1a7bbf"
+                >Tra Cứu Đơn Hàng</a
+              >.
+            </p>
+          </div>
+
+          <div class="guide-step">
+            <h2>
+              <i class="fa-solid fa-star"></i>
+              Bước 6: Review & nhận quà
+            </h2>
+            <p>
+              Sau khi đọc xong, hãy để lại cảm nhận về cuốn sách tại fanpage
+              Z-BookStore để tham gia chương trình
+              <strong>"Review Sách — Nhận Quà"</strong>. Mỗi review chất lượng
+              sẽ nhận bookmark holographic, voucher giảm giá cho đơn tiếp theo
+              và có cơ hội được featured trên trang chủ.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!------------------------------------------------------------>
+      <!-- CHÍNH SÁCH -->
+      <!------------------------------------------------------------>
+
+      <div class="policy-page">
+        <div class="policy-container">
+          <div class="policy-title">
+            <h1>Chính Sách Z-BookStore</h1>
+            <p>Quy định và điều khoản khi mua sách tại Z-BookStore</p>
+          </div>
+
+          <!-- POLICY 1 -->
+          <div class="policy-box">
+            <h2>
+              <i class="fa-solid fa-book"></i>
+              Chính sách đặt hàng
+            </h2>
+            <ul>
+              <li>
+                Khách hàng cần cung cấp đầy đủ họ tên, số điện thoại và địa chỉ
+                giao hàng khi đặt sách.
+              </li>
+              <li>
+                Đơn hàng sẽ được xác nhận qua điện thoại hoặc email trong vòng
+                24 giờ làm việc.
+              </li>
+              <li>
+                Z-BookStore có quyền từ chối đơn hàng không hợp lệ hoặc thông
+                tin không chính xác.
+              </li>
+              <li>
+                Mỗi khách hàng chỉ được đặt tối đa 5 cuốn/tựa sách giới hạn
+                (Limited Edition) để đảm bảo công bằng.
+              </li>
+            </ul>
+          </div>
+
+          <!-- POLICY 2 -->
+          <div class="policy-box">
+            <h2>
+              <i class="fa-solid fa-calendar-check"></i>
+              Chính sách đặt trước (Pre-order)
+            </h2>
+            <ul>
+              <li>
+                Giá đặt trước được <strong>khóa cố định</strong> — không tăng
+                khi sách phát hành chính thức.
+              </li>
+              <li>
+                Khách hàng đặt trước sẽ nhận
+                <strong>bookmark giới hạn</strong> không bán lẻ và được giao
+                hàng ưu tiên trong ngày phát hành.
+              </li>
+              <li>
+                Thanh toán 100% khi đặt trước hoặc cọc tối thiểu 50% tùy chương
+                trình.
+              </li>
+              <li>
+                Không hỗ trợ hủy đơn Pre-order sau khi đã xác nhận. Trường hợp
+                sách bị delay từ nhà xuất bản, Z-BookStore sẽ thông báo và hoàn
+                tiền cọc nếu khách hàng yêu cầu.
+              </li>
+            </ul>
+          </div>
+
+          <!-- POLICY 3 -->
+          <div class="policy-box">
+            <h2>
+              <i class="fa-solid fa-credit-card"></i>
+              Chính sách thanh toán
+            </h2>
+            <ul>
+              <li>
+                Hỗ trợ thanh toán khi nhận hàng <strong>(COD)</strong> cho đơn
+                dưới 500.000đ.
+              </li>
+              <li>
+                Chấp nhận chuyển khoản ngân hàng — thông tin tài khoản có trong
+                email xác nhận đơn.
+              </li>
+              <li>
+                Đơn hàng Pre-order yêu cầu thanh toán trước qua chuyển khoản.
+              </li>
+              <li>
+                Xuất hóa đơn VAT theo yêu cầu — liên hệ hotline để được hỗ trợ.
+              </li>
+            </ul>
+          </div>
+
+          <!-- POLICY 4 -->
+          <div class="policy-box">
+            <h2>
+              <i class="fa-solid fa-truck"></i>
+              Chính sách vận chuyển
+            </h2>
+            <ul>
+              <li>
+                Giao hàng toàn quốc qua các đơn vị vận chuyển uy tín: GHN, GHTK,
+                J&T.
+              </li>
+              <li>
+                Thời gian giao hàng: <strong>2 – 3 ngày</strong> nội thành,
+                <strong>3 – 5 ngày</strong> tỉnh thành khác.
+              </li>
+              <li>
+                Sách được bọc túi PE chống ẩm + carton cứng, đảm bảo không cong
+                bìa khi vận chuyển.
+              </li>
+              <li>
+                Freeship cho đơn hàng từ <strong>300.000đ</strong> trở lên (áp
+                dụng nội thành HCM và Hà Nội).
+              </li>
+              <li>
+                Khách hàng có thể kiểm tra sách trước khi ký nhận. Phát hiện hư
+                hỏng trong quá trình vận chuyển — từ chối nhận và báo ngay cho
+                Z-BookStore.
+              </li>
+            </ul>
+          </div>
+
+          <!-- POLICY 5 -->
+          <div class="policy-box">
+            <h2>
+              <i class="fa-solid fa-rotate-left"></i>
+              Chính sách đổi trả
+            </h2>
+            <ul>
+              <li>
+                Hỗ trợ đổi trả trong vòng <strong>7 ngày</strong> kể từ ngày
+                nhận hàng nếu sách bị lỗi in ấn, thiếu trang, bìa sai so với đặt
+                hàng.
+              </li>
+              <li>
+                Sách phải còn nguyên vẹn, chưa bị gấp, viết hoặc làm hư hỏng
+                thêm.
+              </li>
+              <li>
+                Không hỗ trợ đổi trả với lý do không thích nội dung hoặc đặt
+                nhầm tựa sách.
+              </li>
+              <li>
+                Liên hệ hotline hoặc fanpage kèm ảnh/video minh chứng lỗi sản
+                phẩm để được xử lý nhanh nhất.
+              </li>
+            </ul>
+          </div>
+
+          <!-- POLICY 6 -->
+          <div class="policy-box">
+            <h2>
+              <i class="fa-solid fa-certificate"></i>
+              Cam kết bản quyền
+            </h2>
+            <ul>
+              <li>
+                100% sản phẩm tại Z-BookStore là
+                <strong>sách bản quyền chính hãng</strong> từ các nhà xuất bản
+                được cấp phép tại Việt Nam.
+              </li>
+              <li>
+                Z-BookStore không kinh doanh sách lậu, sách photocopy hoặc bản
+                in không phép dưới mọi hình thức.
+              </li>
+              <li>
+                Mỗi cuốn sách đều có tem kiểm định bản quyền và thông tin nhà
+                xuất bản rõ ràng.
+              </li>
+              <li>
+                Mua sách bản quyền là cách thiết thực nhất để ủng hộ tác giả và
+                ngành xuất bản Việt Nam.
+              </li>
+            </ul>
+          </div>
+
+          <!-- POLICY 7 -->
+          <div class="policy-box">
+            <h2>
+              <i class="fa-solid fa-shield"></i>
+              Chính sách bảo mật
+            </h2>
+            <ul>
+              <li>
+                Thông tin cá nhân của khách hàng được bảo mật tuyệt đối theo quy
+                định pháp luật Việt Nam.
+              </li>
+              <li>
+                Z-BookStore không chia sẻ thông tin khách hàng cho bên thứ ba vì
+                bất kỳ mục đích nào.
+              </li>
+              <li>
+                Dữ liệu chỉ được sử dụng để xử lý đơn hàng, giao hàng và chăm
+                sóc khách hàng.
+              </li>
+              <li>
+                Khách hàng có quyền yêu cầu xóa dữ liệu cá nhân bất kỳ lúc nào
+                bằng cách liên hệ hotline.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </main>
+
+    <!------------------------------------------------------------>
+    <!-- FOOTER -->
+    <!------------------------------------------------------------>
+    <footer>
+      <div class="footer-main">
+        <div class="footer-col">
+          <h4>Giới thiệu về Z-BookStore</h4>
+          <ul>
+            <li><a href="#">Giới thiệu</a></li>
+            <li><a href="#">Liên hệ hợp tác</a></li>
+            <li><a href="#">Tin tức sách</a></li>
+            <li><a href="#">Tuyển dụng</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Hỗ trợ khách hàng</h4>
+          <ul>
+            <li><a href="#">Tra cứu đơn hàng</a></li>
+            <li><a href="#">Hướng dẫn mua hàng</a></li>
+            <li><a href="#">Hướng dẫn thanh toán</a></li>
+            <li><a href="#">Hướng dẫn đặt trước (Pre-order)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Chính sách</h4>
+          <ul>
+            <li><a href="#">Quy định chung</a></li>
+            <li><a href="#">Chính sách vận chuyển</a></li>
+            <li><a href="#">Chính sách bảo mật</a></li>
+            <li><a href="#">Chính sách kiểm hàng</a></li>
+            <li><a href="#">Chính sách đổi trả</a></li>
+            <li><a href="#">Chính sách thanh toán</a></li>
+            <li><a href="#">Chính sách Pre-order</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Thông tin khuyến mãi</h4>
+          <ul>
+            <li><a href="#">Khuyến mãi đang diễn ra</a></li>
+            <li><a href="#">Combo tiết kiệm</a></li>
+            <li><a href="#">Sách mới ra mắt</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <hr class="footer-KeNgang" />
+
+      <div class="footer-bottom">
+        <div class="footer-contact">
+          <h4>Thông tin liên hệ</h4>
+          <p>
+            <strong>CƠ SỞ 1:</strong> 192 Cao Lỗ - Phường Chánh Hưng - TP.HCM
+          </p>
+          <p>
+            <strong>CƠ SỞ 2:</strong> 180 Cao Lỗ - Phường Chánh Hưng - TP.HCM
+          </p>
+          <p>
+            Email:
+            <a href="mailto:z-bookstore.vn@gmail.com"
+              >z-bookstore.vn@gmail.com</a
+            >
+          </p>
+          <p><strong>Hotline 1:</strong> 0817.050.628</p>
+          <p><strong>Hotline 2:</strong> 0758.8149.205</p>
+        </div>
+
+        <div class="footer-social">
+          <h4>Kết nối với chúng tôi</h4>
+          <div class="social-icons">
+            <a
+              href="https://www.facebook.com/TranLeGiaHuy.Zuno/"
+              class="facebook"
+              aria-label="Facebook"
+            >
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a
+              href="https://x.com/Kibishikitai"
+              class="twitter"
+              aria-label="Twitter"
+            >
+              <i class="fa-brands fa-x-twitter"></i>
+            </a>
+            <a
+              href="https://www.instagram.com/zuno1712/"
+              class="instagram"
+              aria-label="Instagram"
+            >
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a
+              href="https://www.youtube.com/@Zuno1712"
+              class="youtube"
+              aria-label="YouTube"
+            >
+              <i class="fab fa-youtube"></i>
+            </a>
+            <a
+              href="https://shopee.sg/user/account/profile"
+              class="shopee"
+              aria-label="Shopee"
+            >
+              <i class="fas fa-store"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-business">
+          <div class="footer-business-inner">
+            <img
+              src="./images/Z_Bookstore_Logo.png"
+              alt="Z-BookStore Logo"
+              class="footer-business-logo"
+            />
+            <div class="footer-business-info">
+              <h4>HỘ KINH DOANH Z-BOOKSTORE</h4>
+              <ul>
+                <li>
+                  GIẤY CHỨNG NHẬN ĐĂNG KÝ HỘ KINH DOANH<br />Số 01K8035445 cấp
+                  ngày 18/10/2024<br />Tại UBND QUẬN NAM TỪ LIÊM
+                </li>
+                <li>MST: 8717131113</li>
+              </ul>
+            </div>
+          </div>
+          <div class="footer-certified">
+            <img
+              src="./images/Thông Báo bộ.jpg"
+              alt="Đã thông báo Bộ Công Thương"
+            />
+          </div>
+        </div>
+      </div>
+      s
+
+      <div class="footer-copyright">
+        Bản quyền thuộc về Z-BookStore © 2025 — Open a World of Stories
+      </div>
+    </footer>
+
+    <script src="./js/main.js"></script>
+  </body>
+</html>

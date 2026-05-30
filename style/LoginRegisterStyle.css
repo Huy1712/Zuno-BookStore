@@ -1,0 +1,264 @@
+.auth-page {
+    min-height: calc(100vh - 104px);
+    background: linear-gradient(135deg, #e3f2fd 0%, #b3e5fc 50%, #81d4fa 100%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px 16px;
+}
+
+.auth-card {
+    background: #fff;
+    border-radius: 16px;
+    box-shadow: 0 10px 40px rgba(135, 206, 250, 0.2);
+    width: 100%;
+    max-width: 440px;
+    overflow: hidden;
+}
+
+.auth-header {
+    background: lightskyblue;
+    padding: 28px 32px 24px;
+    text-align: center;
+}
+
+.auth-header .logo-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: #1a4a6e;
+}
+
+.auth-header .logo-link img {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.9);
+    object-fit: cover;
+}
+
+.auth-header .logo-link span {
+    font-size: 1.4rem;
+    font-weight: 900;
+    font-style: italic;
+    letter-spacing: 1px;
+}
+
+.auth-header h2 {
+    margin-top: 14px;
+    font-size: 1.05rem;
+    font-weight: 600;
+    color: #2c5e82;
+    opacity: 0.9;
+}
+
+.auth-body {
+    padding: 32px;
+}
+
+.form-group {
+    margin-bottom: 18px;
+}
+
+.form-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 600;
+    color: #4a5568;
+    margin-bottom: 6px;
+}
+
+.input-wrap {
+    position: relative;
+}
+
+.input-wrap input {
+    width: 100%;
+    padding: 11px 14px 11px 40px;
+    border: 1.5px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #333;
+    outline: none;
+    transition: border-color 0.2s, box-shadow 0.2s;
+    box-sizing: border-box;
+}
+
+.input-wrap input:focus {
+    border-color: #64b5f6;
+    box-shadow: 0 0 0 3px rgba(135, 206, 250, 0.25);
+}
+
+.form-options {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 22px;
+    font-size: 13px;
+}
+
+.form-options label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #555;
+    cursor: pointer;
+}
+
+.form-options a {
+    color: #1e88e5;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.form-options a:hover {
+    text-decoration: underline;
+}
+
+.btn-auth {
+    width: 100%;
+    padding: 13px;
+    background: lightskyblue;
+    border: none;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: 700;
+    color: #1a4a6e;
+    cursor: pointer;
+    transition: background 0.2s, transform 0.1s;
+    letter-spacing: 0.5px;
+}
+
+.btn-auth:hover {
+    background: #80d4ff;
+}
+
+.btn-auth:active {
+    transform: scale(0.98);
+}
+
+.auth-divider {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin: 22px 0;
+    color: #a0aec0;
+    font-size: 12px;
+}
+
+.auth-divider::before,
+.auth-divider::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: #edf2f7;
+}
+
+.btn-social {
+    width: 100%;
+    padding: 11px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    transition: opacity 0.2s, transform 0.1s;
+    border: none;
+}
+
+.btn-social:active {
+    transform: scale(0.98);
+}
+
+.btn-google {
+    background: #fff;
+    border: 1.5px solid #e2e8f0 !important;
+    color: #4a5568;
+}
+
+.btn-google:hover {
+    background: #f7fafc;
+}
+
+.btn-facebook {
+    background: #1877f2;
+    color: #fff;
+    margin-top: 10px;
+}
+
+.btn-facebook:hover {
+    opacity: 0.9;
+}
+
+.auth-footer {
+    text-align: center;
+    padding: 0 32px 28px;
+    font-size: 13px;
+    color: #718096;
+}
+
+.auth-footer a {
+    color: #1e88e5;
+    font-weight: 600;
+    text-decoration: none;
+}
+
+.auth-footer a:hover {
+    text-decoration: underline;
+}
+
+.error-message {
+    color: #e53e3e;
+    font-size: 12px;
+    margin-top: 5px;
+    padding-left: 2px;
+}
+
+.btn-guest {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+    background: none;
+    border: none;
+    color: #718096;
+    font-size: 13px;
+    margin-top: 12px;
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.btn-guest:hover {
+    color: #1e88e5;
+}
+
+.icon-left {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #a0aec0;
+}
+
+.input-wrap i:not(.icon-left) {
+    position: absolute;
+    left: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #a0aec0;
+}
+
+.toggle-pw {
+    position: absolute;
+    right: 15px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #a0aec0;
+    z-index: 10;
+}

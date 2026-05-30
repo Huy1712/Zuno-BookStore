@@ -1,0 +1,96 @@
+/* ------------------------------------------------------------ */
+/* BAITAP LAB - Z-BookStore theme (lightskyblue)                */
+/* ------------------------------------------------------------ */
+
+.labs-main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: #e8f6fd;
+    padding: 40px 20px;
+    margin-bottom: 40px;
+}
+
+.labs-main h1 {
+    font-size: 2.2rem;
+    margin-bottom: 32px;
+    color: #1a7bbf;
+    letter-spacing: 1px;
+}
+
+.Lab-title {
+    font-size: 1.5rem;
+    margin-bottom: 16px;
+    color: #fff;
+}
+
+.lab-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #87ceeb;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(135, 206, 235, 0.4);
+    width: 100%;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.lab-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 20px rgba(135, 206, 235, 0.55);
+}
+
+.labs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    width: 80%;
+}
+
+.lab-files {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffffff;
+    padding: 16px 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+    list-style: none;
+    width: 85%;
+    margin-top: 8px;
+}
+
+.lab-files li {
+    margin-bottom: 10px;
+    font-size: 1rem;
+    color: #333;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.lab-files li:last-child {
+    margin-bottom: 0;
+}
+
+.lab-files li i {
+    color: #5bb8e0;
+    font-size: 1rem;
+}
+
+.lab-files li a {
+    color: #1a7bbf;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.lab-files li a:hover {
+    color: #5bb8e0;
+    text-decoration: underline;
+}

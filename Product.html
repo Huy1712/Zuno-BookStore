@@ -1,0 +1,1324 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sản Phẩm - Z-BookStore</title>
+    <link rel="stylesheet" href="./style/style.css" />
+    <link rel="stylesheet" href="./style/StyleCart.css" />
+    <link rel="stylesheet" href="./style/News&Tutorial.css" />
+    <link rel="stylesheet" href="./style/productStyle.css" />
+    <link rel="stylesheet" href="./style/styleMobile.css" />
+    <script
+      src="https://kit.fontawesome.com/69ca47d384.js"
+      crossorigin="anonymous"
+    ></script>
+  </head>
+
+  <body>
+    <!----------------------------------------------------------->
+    <!-- MOBILE -->
+    <!----------------------------------------------------------->
+
+    <!-- Overlay -->
+    <div
+      class="mobile-menu-overlay"
+      id="mobileOverlay"
+      onclick="closeMobileMenu()"
+    ></div>
+
+    <!-- Drawer Danh Mục -->
+    <div class="mobile-menu-drawer" id="mobileDrawer">
+      <div class="drawer-header">
+        <span>Danh Mục</span>
+        <button class="drawer-close">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+      </div>
+      <ul>
+        <li><a href="./baitap.html">Bài Tập Lab</a></li>
+        <li><a href="./Product.html">Light Novel Nhật</a></li>
+        <li><a href="./Product.html">Light Novel Hàn (Web Novel)</a></li>
+        <li><a href="./Product.html">Light Novel Trung</a></li>
+        <li><a href="./Product.html">Manga / Comic</a></li>
+        <li><a href="./Product.html">Novel Việt Nam</a></li>
+        <li><a href="./Product.html">Artbook & Fanbook</a></li>
+        <li><a href="./Product.html">Đặt Trước 2025</a></li>
+        <li><a href="./Product.html">Đặt Trước 2026</a></li>
+        <li><a href="./Product.html">Bookmark & Phụ Kiện Sách</a></li>
+        <li><a href="./Product.html">Hộp Bảo Quản Sách</a></li>
+        <li><a href="./Product.html">Goods & Merchandise</a></li>
+        <li><a href="./Product.html">Flash Sale!!!</a></li>
+        <li><a href="./Product.html">Mã Giảm Giá</a></li>
+      </ul>
+    </div>
+
+    <!-- Mobile đăng nhập đăng ký khi click -->
+    <div class="mobile-account-dropdown" id="mobileAccountDropdown">
+      <a href="login.html"
+        ><i class="fa-solid fa-right-to-bracket"></i> Đăng Nhập</a
+      >
+      <a href="register.html"><i class="fa-solid fa-user-plus"></i> Đăng Ký</a>
+    </div>
+
+    <!-- Bottom Nav -->
+    <nav class="mobile-bottom-nav">
+      <a href="index.html" class="nav-item">
+        <i class="fa-solid fa-house"></i>
+        <span>Trang chủ</span>
+      </a>
+      <a href="#" class="nav-item" data-action="menu">
+        <i class="fa-solid fa-bars"></i>
+        <span>Danh mục</span>
+      </a>
+      <a href="lienhe.html" class="nav-item">
+        <i class="fa-solid fa-phone"></i>
+        <span>Liên hệ</span>
+      </a>
+      <a href="./login.html" class="nav-item">
+        <i class="fa-solid fa-user"></i>
+        <span>Tài khoản</span>
+      </a>
+      <a href="./shoppingcart.html" class="nav-item">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span>Giỏ hàng</span>
+      </a>
+    </nav>
+
+    <!----------------------------------------------------------->
+    <!-- DESKTOP - HEADER -->
+    <!----------------------------------------------------------->
+
+    <header class="header">
+      <!-- TẦNG 1: Logo + Search + Hotline + Icons -->
+      <div class="header-top">
+        <div class="header-top-inner">
+          <!-- Logo -->
+          <div class="logo-container">
+            <a href="index.html" class="logo">
+              <img src="./images/Z_Bookstore_Logo.png" alt="Z-Logo" />
+              <span class="logo-text">Z-BookStore</span>
+            </a>
+          </div>
+
+          <!-- Search -->
+          <div class="search-container">
+            <input
+              type="text"
+              class="search"
+              placeholder="Tìm tên sách, tác giả, thể loại..."
+            />
+            <button class="search-btn">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+          </div>
+
+          <!-- Hotline -->
+          <div class="hotline-group">
+            <div class="hotline-item">
+              <i class="fa-solid fa-headset"></i>
+              <div>
+                <span>Hotline CS1:</span>
+                <strong>0817.050.628</strong>
+              </div>
+            </div>
+            <div class="hotline-item">
+              <i class="fa-solid fa-headset"></i>
+              <div>
+                <span>Hotline CS2:</span>
+                <strong>0758.8149.205</strong>
+              </div>
+            </div>
+            <div class="hotline-item">
+              <i class="fa-solid fa-store"></i>
+              <div>
+                <span
+                  ><strong
+                    ><a href="lienhe.html">Hệ Thống Cửa Hàng</a></strong
+                  ></span
+                >
+              </div>
+            </div>
+          </div>
+
+          <!-- User + Cart -->
+          <div class="user-ShoppingCart">
+            <div class="dropdown-user">
+              <button class="icon-btn" id="btn-user">
+                <i class="fas fa-user"></i>
+              </button>
+              <div class="dropdown-menu" id="user-menu">
+                <a href="login.html"
+                  ><i class="fa-solid fa-right-to-bracket"></i>Đăng Nhập</a
+                >
+                <a href="register.html"
+                  ><i class="fa-solid fa-user-plus"></i>Đăng Ký</a
+                >
+              </div>
+            </div>
+            <button
+              class="icon-btn cart-btn"
+              aria-label="Giỏ hàng"
+              onclick="window.location.href = './shoppingcart.html'"
+            >
+              <i class="fas fa-shopping-cart"></i>
+            </button>
+          </div>
+        </div>
+      </div>
+
+      <!-- TẦNG 2: Navigation Menu -->
+      <div class="header-nav">
+        <div class="header-nav-inner">
+          <nav>
+            <ul class="menu">
+              <li><a href="index.html">Trang Chủ</a></li>
+
+              <li>
+                <a href="#"
+                  >Light Novel <i class="fa-solid fa-chevron-down"></i
+                ></a>
+                <ul class="submenu">
+                  <li class="has-sub">
+                    <a href="#"
+                      >Nhật Bản <i class="fa-solid fa-chevron-right"></i
+                    ></a>
+                    <ul class="submenu-right">
+                      <li><a href="./Product.html">Sword Art Online</a></li>
+                      <li><a href="./Product.html">Re:Zero</a></li>
+                      <li><a href="./Product.html">Overlord</a></li>
+                      <li>
+                        <a href="./Product.html">Classroom of the Elite</a>
+                      </li>
+                      <li><a href="./Product.html">Mushoku Tensei</a></li>
+                      <li><a href="./Product.html">Xem Tất Cả</a></li>
+                    </ul>
+                  </li>
+                  <li class="has-sub">
+                    <a href="#"
+                      >Hàn Quốc (Web Novel)
+                      <i class="fa-solid fa-chevron-right"></i
+                    ></a>
+                    <ul class="submenu-right">
+                      <li><a href="./Product.html">Solo Leveling</a></li>
+                      <li><a href="./Product.html">Omniscient Reader</a></li>
+                      <li>
+                        <a href="./Product.html">The Beginning After The End</a>
+                      </li>
+                      <li><a href="./Product.html">Xem Tất Cả</a></li>
+                    </ul>
+                  </li>
+                  <li class="has-sub">
+                    <a href="#"
+                      >Trung Quốc <i class="fa-solid fa-chevron-right"></i
+                    ></a>
+                    <ul class="submenu-right">
+                      <li><a href="./Product.html">Đấu Phá Thương Khung</a></li>
+                      <li><a href="./Product.html">Tru Tiên</a></li>
+                      <li><a href="./Product.html">Xem Tất Cả</a></li>
+                    </ul>
+                  </li>
+                  <li><a href="./Product.html">Sắp Ra Mắt</a></li>
+                </ul>
+              </li>
+
+              <li>
+                <a href="./Product.html"
+                  >Manga / Artbook <i class="fa-solid fa-chevron-down"></i
+                ></a>
+                <ul class="submenu">
+                  <li class="has-sub">
+                    <a href="./Product.html"
+                      >Manga Nhật <i class="fa-solid fa-chevron-right"></i
+                    ></a>
+                    <ul class="submenu-right">
+                      <li><a href="./Product.html">Shounen</a></li>
+                      <li><a href="./Product.html">Shoujo</a></li>
+                      <li><a href="./Product.html">Seinen</a></li>
+                      <li><a href="./Product.html">Isekai</a></li>
+                    </ul>
+                  </li>
+                  <li class="has-sub">
+                    <a href="./Product.html"
+                      >Artbook & Fanbook
+                      <i class="fa-solid fa-chevron-right"></i
+                    ></a>
+                    <ul class="submenu-right">
+                      <li><a href="./Product.html">Official Artbook</a></li>
+                      <li><a href="./Product.html">Character Guide</a></li>
+                      <li><a href="./Product.html">Fan-Made Doujin</a></li>
+                    </ul>
+                  </li>
+                  <li><a href="./Product.html">Novel Việt Nam</a></li>
+                </ul>
+              </li>
+
+              <li>
+                <a href="./Product.html"
+                  >Khuyến Mãi <i class="fa-solid fa-chevron-down"></i
+                ></a>
+                <ul class="submenu">
+                  <li><a href="./Product.html">Flash Sale!!!</a></li>
+                  <li><a href="./Product.html">Mã Giảm Giá</a></li>
+                  <li><a href="./Product.html">Combo Tiết Kiệm</a></li>
+                </ul>
+              </li>
+
+              <li>
+                <a href="#"
+                  >Đặt Trước <i class="fa-solid fa-chevron-down"></i
+                ></a>
+                <ul class="submenu">
+                  <li><a href="./Product.html">Phát Hành 2025</a></li>
+                  <li><a href="./Product.html">Phát Hành 2026</a></li>
+                  <li><a href="./Product.html">Phát Hành 2027</a></li>
+                </ul>
+              </li>
+
+              <li>
+                <a href="./Tutorial.html"
+                  >Hướng Dẫn <i class="fa-solid fa-chevron-down"></i
+                ></a>
+                <ul class="submenu">
+                  <li><a href="./Tutorial.html">Hướng Dẫn Mua Hàng</a></li>
+                  <li><a href="./Tutorial.html">Hướng Dẫn Tra Cứu Đơn</a></li>
+                  <li><a href="./Tutorial.html">Hướng Dẫn Đặt Trước</a></li>
+                  <li><a href="./Tutorial.html">Câu Hỏi Thường Gặp</a></li>
+                </ul>
+              </li>
+
+              <li>
+                <a href="#">Tin Tức <i class="fa-solid fa-chevron-down"></i></a>
+                <ul class="submenu">
+                  <li><a href="./news.html">Tin Tức Light Novel</a></li>
+                  <li><a href="./news.html">Sách Mới Ra Mắt</a></li>
+                  <li><a href="./news.html">Review Sách</a></li>
+                </ul>
+              </li>
+
+              <li><a href="lienhe.html">Liên Hệ</a></li>
+
+              <li>
+                <a href="#">Khác <i class="fa-solid fa-chevron-down"></i></a>
+                <ul class="submenu">
+                  <li><a href="./Tutorial.html">Tra Cứu Đơn Hàng</a></li>
+                  <li><a href="./Tutorial.html">Chính Sách Đổi Trả</a></li>
+                  <li><a href="./baitap.html">Bài Tập Lab</a></li>
+                </ul>
+              </li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <!------------------------------------------------------------>
+    <!-- MAIN -->
+    <!------------------------------------------------------------>
+    <main class="main" style="margin-top: 20px">
+      <h2
+        style="
+          margin-bottom: 16px;
+          font-size: 20px;
+          border-left: 4px solid #87ceeb;
+          padding-left: 12px;
+        "
+      >
+        Tất Cả Sản Phẩm
+      </h2>
+
+      <!-- Sắp Xếp -->
+      <div class="arrange">
+        <select class="sort-select" id="sort-select" onchange="sortProducts()">
+          <option value="">Sắp xếp: Mặc định</option>
+          <option value="asc">Giá: Thấp → Cao</option>
+          <option value="desc">Giá: Cao → Thấp</option>
+          <option value="name">Tên A → Z</option>
+        </select>
+        <span id="product-count"></span>
+      </div>
+
+      <!------------------------------------------------------------>
+      <!-- ALL - PRODUCT -->
+      <!------------------------------------------------------------>
+
+      <div class="product-grid" id="product-grid">
+        <!-- 1. Overlord Tập 1 -->
+        <div class="product-card">
+          <div class="product-img">
+            <img src="./images/overlord1.webp" alt="Overlord Tập 1" />
+            <span class="discount">-20%</span>
+            <div class="product-overlay">
+              <button
+                class="btn-view"
+                onclick="openModal(this)"
+                data-name="Overlord - Tập 1: Ngày Cuối Cùng Của Yggdrasil (Bìa Cứng)"
+                data-price="189.000đ"
+                data-img1="./images/overlord1.webp"
+                data-desc="Overlord là bộ light novel isekai của tác giả Kugane Maruyama, minh họa bởi so-bin. Câu chuyện về Momonga — game thủ bị kẹt lại trong DMMO-RPG Yggdrasil khi server đóng cửa, bỗng nhận ra những NPC đã có ý thức thật sự.
+
+Tập 1 mở đầu hành trình chinh phục thế giới mới của Ainz Ooal Gown tại Lăng Mộ Nazarick. Bản bìa cứng cao cấp in hình minh họa màu toàn trang, kèm bookmark giới hạn khi đặt trước.
+
+Thông tin sách:
+- Tác giả: Kugane Maruyama | Minh họa: so-bin
+- Dịch giả: Nhóm dịch OVN
+- Số trang: 312 trang | Khổ sách: 13 x 18.5 cm
+- Thể loại: Isekai / Fantasy / Dark Fantasy"
+              >
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h4>Overlord - Tập 1: Ngày Cuối Cùng Của Yggdrasil (Bìa Cứng)</h4>
+            <p class="price">189.000đ</p>
+          </div>
+        </div>
+
+        <!-- 2. Re:Zero Tập 1 -->
+        <div class="product-card">
+          <div class="product-img">
+            <img src="./images/re_zero_1.png" alt="Re:Zero Tập 1" />
+            <div class="product-overlay">
+              <button
+                class="btn-view"
+                onclick="openModal(this)"
+                data-name="Re:Zero - Bắt Đầu Lại Ở Thế Giới Khác - Tập 1"
+                data-price="149.000đ"
+                data-img1="./images/re_zero_1.png"
+                data-desc="Re:Zero kara Hajimeru Isekai Seikatsu — tác giả Tappei Nagatsuki, minh họa Shinichirou Otsuka. Natsuki Subaru bị triệu hồi đến thế giới fantasy và sở hữu khả năng 'Trở Về Từ Cái Chết' — hồi sinh tại điểm lưu mỗi khi chết.
+
+Tập 1 mở đầu với cuộc gặp gỡ định mệnh giữa Subaru và half-elf bí ẩn Emilia, kéo theo hàng loạt vòng lặp sinh tử đầy căng thẳng và cảm xúc.
+
+Thông tin sách:
+- Tác giả: Tappei Nagatsuki | Minh họa: Shinichirou Otsuka
+- Số trang: 280 trang | Khổ sách: 13 x 18.5 cm
+- Thể loại: Isekai / Drama / Psychological"
+              >
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h4>Re:Zero - Bắt Đầu Lại Ở Thế Giới Khác - Tập 1</h4>
+            <p class="price">149.000đ</p>
+          </div>
+        </div>
+
+        <!-- 3. SAO Boxset -->
+        <div class="product-card">
+          <div class="product-img">
+            <img src="./images/sao.jpg" alt="SAO Boxset" />
+            <span class="discount">-15%</span>
+            <div class="product-overlay">
+              <button
+                class="btn-view"
+                onclick="openModal(this)"
+                data-name="Sword Art Online - Trọn Bộ 26 Tập + Boxset"
+                data-price="2.890.000đ"
+                data-img1="./images/sao.jpg"
+                data-desc="Bộ Sword Art Online (SAO) đầy đủ 26 tập chính thức — tác giả Reki Kawahara, minh họa abec. Bộ light novel khai sinh xu hướng 'game isekai' trong văn hóa đại chúng toàn cầu.
+
+Boxset trọn bộ gồm: 26 tập chính + 4 tập ngoại truyện + 1 artbook mini + bookcard nhân vật + postcard set giới hạn.
+
+Tiết kiệm 15% so với mua lẻ. Giao hàng bảo quản cẩn thận trong hộp đựng riêng cho toàn series.
+
+Thông tin sách:
+- Tác giả: Reki Kawahara | Minh họa: abec
+- Tổng số tập: 26 chính + 4 ngoại truyện (hoàn kết)
+- Thể loại: Game / Isekai / Action / Romance"
+              >
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h4>Sword Art Online - Trọn Bộ 26 Tập + Boxset</h4>
+            <p class="price">2.890.000đ</p>
+          </div>
+        </div>
+
+        <!-- 4. Classroom of the Elite -->
+        <div class="product-card">
+          <div class="product-img">
+            <img src="./images/cl.jpg" alt="Classroom of the Elite" />
+            <span class="discount">-10%</span>
+            <div class="product-overlay">
+              <button
+                class="btn-view"
+                onclick="openModal(this)"
+                data-name="Classroom of the Elite - Tập 1 (Bìa Cứng Đặc Biệt)"
+                data-price="219.000đ"
+                data-img1="./images/cl.jpg"
+                data-desc="Youkoso Jitsuryoku Shijou Shugi no Kyoushitsu e — Chào Mừng Đến Lớp Học Thực Lực Tối Thượng. Tác giả Syougo Kinugasa, minh họa Shunsaku Tomose.
+
+Trường Trung Học Tiên Tiến — nơi tưởng hoàn hảo nhưng ẩn chứa sự cạnh tranh tàn nhẫn giữa các lớp học. Kiyotaka Ayanokouji — học sinh bí ẩn cố tình giấu đi thực lực của mình.
+
+Bìa cứng đặc biệt Z-BookStore kèm: bookmark nhân vật holographic + postcard Horikita art màu + bao bảo vệ transparent.
+
+Thông tin sách:
+- Tác giả: Syougo Kinugasa | Minh họa: Shunsaku Tomose
+- Số trang: 326 trang | Thể loại: School Life / Psychological / Drama"
+              >
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h4>Classroom of the Elite - Tập 1 (Bìa Cứng Đặc Biệt)</h4>
+            <p class="price">219.000đ</p>
+          </div>
+        </div>
+
+        <!-- 5. Solo Leveling -->
+        <div class="product-card">
+          <div class="product-img">
+            <img src="./images/solo_leveling.webp" alt="Solo Leveling" />
+            <span class="discount">-10%</span>
+            <div class="product-overlay">
+              <button
+                class="btn-view"
+                onclick="openModal(this)"
+                data-name="Solo Leveling - Tập 1 (Bản Màu Toàn Tập)"
+                data-price="259.000đ"
+                data-img1="./images/solo_leveling.webp"
+                data-desc="Solo Leveling (나 혼자만 레벨업) — web novel Hàn Quốc hiện tượng của tác giả Chugong, minh họa DUBU. Sung Jin-Woo — thợ săn cấp E yếu nhất thế giới, nhận được 'System' bí ẩn cho phép anh level up không giới hạn.
+
+Phiên bản bản màu toàn tập: in với toàn bộ minh họa màu sắc nét, giấy coated cao cấp, bìa cứng emboss ánh kim.
+
+Thông tin sách:
+- Tác giả: Chugong | Minh họa: DUBU (Jang Sung-rak)
+- Số trang: 360 trang (bản màu)
+- Thể loại: Action / Fantasy / System / Hunter
+- Đã được chuyển thể thành anime 2024"
+              >
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h4>Solo Leveling - Tập 1 (Bản Màu Toàn Tập)</h4>
+            <p class="price">259.000đ</p>
+          </div>
+        </div>
+
+        <!-- 6. Mushoku Tensei -->
+        <div class="product-card">
+          <div class="product-img">
+            <img src="./images/Mushoku_Tensei_1.jpeg" alt="Mushoku Tensei" />
+            <span class="discount">-10%</span>
+            <div class="product-overlay">
+              <button
+                class="btn-view"
+                onclick="openModal(this)"
+                data-name="Mushoku Tensei - Thất Nghiệp Đầu Thai Quyết Chí - Tập 1"
+                data-price="169.000đ"
+                data-img1="./images/Mushoku_Tensei_1.jpeg"
+                data-desc="Mushoku Tensei: Isekai Ittara Honki Dasu — tác giả Rifujin na Magonote, minh họa Shirotaka. Cha đẻ của thể loại isekai hiện đại — người đàn ông 34 tuổi tái sinh vào thế giới fantasy với ký ức đầy đủ.
+
+World-building chi tiết, nhân vật phát triển tâm lý sâu sắc nhất thể loại, magic system độc đáo 7 cấp độ.
+
+Thông tin sách:
+- Tác giả: Rifujin na Magonote | Minh họa: Shirotaka
+- Số trang: 296 trang | Tổng số tập: 26 (hoàn kết)
+- Thể loại: Isekai / Fantasy / Slice of Life
+- Anime adaptation 2021 đánh giá cực cao"
+              >
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h4>Mushoku Tensei - Thất Nghiệp Đầu Thai Quyết Chí - Tập 1</h4>
+            <p class="price">169.000đ</p>
+          </div>
+        </div>
+
+        <!-- 7. Shield Hero -->
+        <div class="product-card">
+          <div class="product-img">
+            <img
+              src="./images/The_Rising_of_the_Shield_Hero_light_novel_vol_1.jpg"
+              alt="Shield Hero"
+            />
+            <span class="discount">-10%</span>
+            <div class="product-overlay">
+              <button
+                class="btn-view"
+                onclick="openModal(this)"
+                data-name="Tấm Khiên Huyền Thoại - Tập 1 (The Rising of the Shield Hero)"
+                data-price="159.000đ"
+                data-img1="./images/The_Rising_of_the_Shield_Hero_light_novel_vol_1.jpg"
+                data-desc="Tate no Yuusha no Nariagari — tác giả Aneko Yusagi, minh họa Seira Minami. Iwatani Naofumi, Anh Hùng Tấm Khiên bị phản bội ngay ngày đầu, phải xây dựng lại mọi thứ từ đầu.
+
+Nổi tiếng với cốt truyện anti-hero, hệ thống phòng thủ độc đáo và diễn biến cảm xúc gai góc. Khác biệt hoàn toàn so với isekai tiêu chuẩn.
+
+Thông tin sách:
+- Tác giả: Aneko Yusagi | Minh họa: Seira Minami
+- Số trang: 320 trang | Tổng số tập: 22 (hoàn kết)
+- Thể loại: Isekai / Action / Anti-hero"
+              >
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h4>
+              Tấm Khiên Huyền Thoại - Tập 1 (The Rising of the Shield Hero)
+            </h4>
+            <p class="price">159.000đ</p>
+          </div>
+        </div>
+
+        <!-- 8. Omniscient Reader -->
+        <div class="product-card">
+          <div class="product-img">
+            <img src="./images/ttdg.webp" alt="Omniscient Reader" />
+            <span class="discount">-7%</span>
+            <div class="product-overlay">
+              <button
+                class="btn-view"
+                onclick="openModal(this)"
+                data-name="Omniscient Reader - Tập 1 (Bản Việt Ngữ Bìa Cứng)"
+                data-price="229.000đ"
+                data-img1="./images/ttdg.webp"
+                data-desc="Omniscient Reader's Viewpoint (전지적 독자 시점) — tác giả sing N song. Kim Dokja — độc giả duy nhất hoàn thành web novel 'Three Ways to Survive in a Ruined World', chứng kiến thế giới trong truyện trở thành hiện thực.
+
+Meta-narrative cực kỳ thông minh về vai trò của độc giả và nhân vật. Từng đoạt giải best novel Hàn Quốc nhiều năm liên tiếp.
+
+Bản quyền chính thức in tại Việt Nam. Bìa cứng, giấy kem mắt.
+
+Thông tin sách:
+- Tác giả: sing N song
+- Số trang: 380 trang
+- Thể loại: Apocalypse / Fantasy / Meta-narrative"
+              >
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h4>Omniscient Reader - Tập 1 (Bản Việt Ngữ Bìa Cứng)</h4>
+            <p class="price">229.000đ</p>
+          </div>
+        </div>
+
+        <!-- 9. No Game No Life Bundle -->
+        <div class="product-card">
+          <div class="product-img">
+            <img src="./images/ngnl.jpg" alt="No Game No Life" />
+            <span class="discount">-7%</span>
+            <div class="product-overlay">
+              <button
+                class="btn-view"
+                onclick="openModal(this)"
+                data-name="No Game No Life - Tập 1 + Artbook Màu Giới Hạn"
+                data-price="399.000đ"
+                data-img1="./images/ngnl.jpg"
+                data-desc="No Game No Life — tác giả kiêm minh họa Yuu Kamiya. Sora và Shiro — bộ đôi game thủ huyền thoại bị triệu hồi đến thế giới Disboard nơi mọi xung đột được giải quyết bằng trò chơi.
+
+Bundle đặc biệt giới hạn chỉ có tại Z-BookStore:
+- Light Novel Tập 1 bìa cứng
+- Artbook màu 48 trang minh họa Yuu Kamiya
+- 2 Postcard holographic Sora & Shiro
+- Bookmark len thêu nhân vật
+
+Thông tin sách:
+- Tác giả & Minh họa: Yuu Kamiya
+- Số trang LN: 288 trang | Artbook: 48 trang màu toàn bộ
+- Thể loại: Fantasy / Game / Comedy"
+              >
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h4>No Game No Life - Tập 1 + Artbook Màu Giới Hạn</h4>
+            <p class="price">399.000đ</p>
+          </div>
+        </div>
+
+        <!-- 10. Tensei Slime -->
+        <div class="product-card">
+          <div class="product-img">
+            <img src="./images/slimee.jpg" alt="Tensei Slime" />
+            <span class="discount">-7%</span>
+            <div class="product-overlay">
+              <button
+                class="btn-view"
+                onclick="openModal(this)"
+                data-name="Tensei Shitara Slime Datta Ken - Tập 1 [Đặt Trước - Q1/2027]"
+                data-price="179.000đ"
+                data-img1="./images/slimee.jpg"
+                data-desc="Tensei Shitara Slime Datta Ken — bản dịch Việt ngữ bản quyền chính thức lần đầu tiên! Tác giả Fuse, minh họa Mitz Vah. Satoru Mikami tái sinh thành slime với kỹ năng Predator cực kỳ bá đạo.
+
+Sản phẩm đặt trước — phát hành dự kiến Q1/2027:
+- Khóa giá theo giá đặt trước, không tăng khi phát hành
+- Bookmark giới hạn chỉ dành cho người đặt trước
+- Giao hàng ưu tiên ngay ngày phát hành
+
+Thông tin sách:
+- Tác giả: Fuse | Minh họa: Mitz Vah
+- Thể loại: Isekai / Monster / Kingdom Building
+- Dự kiến phát hành: Q1/2027"
+              >
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h4>
+              Tensei Shitara Slime Datta Ken - Tập 1 [Đặt Trước - Q1/2027]
+            </h4>
+            <p class="price">179.000đ</p>
+          </div>
+        </div>
+
+        <!-- 11. Toaru Index -->
+        <div class="product-card">
+          <div class="product-img">
+            <img src="./images/ct.jpg" alt="Toaru Index" />
+            <span class="discount">-0%</span>
+            <div class="product-overlay">
+              <button
+                class="btn-view"
+                onclick="openModal(this)"
+                data-name="Toaru Majutsu no Index - Tập 1 (Bản Giới Hạn Kèm CD Nhạc)"
+                data-price="249.000đ"
+                data-img1="./images/ct.jpg"
+                data-desc="Toaru Majutsu no Index — Một Phép Thuật Nhất Định Cấm Chỉ. Tác giả Kazuma Kamachi, minh họa Kiyotaka Haimura. Xây dựng một trong những fictional universe phong phú nhất với Academy City.
+
+Bundle giới hạn kèm CD nhạc OST anime vol.1 chính hãng Geneon.
+
+Nhân vật: Kamijou Touma (Imagine Breaker) — Index Librorum Prohibitorum — Misaka Mikoto (Railgun).
+
+Thông tin sách:
+- Tác giả: Kazuma Kamachi | Minh họa: Kiyotaka Haimura
+- Số trang: 304 trang
+- Thể loại: Sci-Fi / Magic / Action"
+              >
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h4>Toaru Majutsu no Index - Tập 1 (Bản Giới Hạn Kèm CD Nhạc)</h4>
+            <p class="price">249.000đ</p>
+          </div>
+        </div>
+
+        <!-- 12. Saikano Manga -->
+        <div class="product-card">
+          <div class="product-img">
+            <img src="./images/saishuu.jpg" alt="Saikano Manga" />
+            <span class="discount">-0%</span>
+            <div class="product-overlay">
+              <button
+                class="btn-view"
+                onclick="openModal(this)"
+                data-name="Saishuu Heiki Kanojo - Cô Gái Vũ Khí Tối Hậu (Manga Bản Đặc Biệt)"
+                data-price="99.000đ"
+                data-img1="./images/saishuu.jpg"
+                data-desc="Saishuu Heiki Kanojo (Saikano) — tác giả Shin Takahashi. Một trong những manga bi kịch lãng mạn đình đám nhất: đã khóc thì phải đọc.
+
+Chise — cô gái bình thường của Shūji — trở thành vũ khí hủy diệt tối thượng của Quân đội Nhật. Khi chiến tranh và tình yêu va chạm, điều còn lại là gì?
+
+Phiên bản bìa đặc biệt kỷ niệm 20 năm, in lại giấy cao cấp kèm afterword của tác giả.
+
+Thông tin sách:
+- Tác giả: Shin Takahashi
+- Tổng số tập: 7 (hoàn kết) | Giá trên là 1 tập
+- Thể loại: Romance / Tragedy / War / Drama"
+              >
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h4>Saishuu Heiki Kanojo - Cô Gái Vũ Khí Tối Hậu (Manga)</h4>
+            <p class="price">99.000đ</p>
+          </div>
+        </div>
+
+        <!-- 13. Ghost in the Shell Manga -->
+        <div class="product-card">
+          <div class="product-img">
+            <img
+              src="./images/Ghost in the Shell.jpg"
+              alt="Ghost in the Shell"
+            />
+            <span class="discount">-10%</span>
+            <div class="product-overlay">
+              <button
+                class="btn-view"
+                onclick="openModal(this)"
+                data-name="Ghost in the Shell - Manga Tập 1 (Bản Bìa Cứng Kỷ Niệm 35 Năm)"
+                data-price="289.000đ"
+                data-img1="./images/Ghost in the Shell.jpg"
+                data-desc="Ghost in the Shell (攻殻機動隊) — manga kinh điển của Shirow Masamune. Motoko Kusanagi — Major của Section 9 — điều tra tội phạm mạng trong thế giới cyberpunk tương lai nơi ranh giới con người và máy móc tan biến.
+
+Phiên bản bìa cứng kỷ niệm 35 năm tái bản có in màu các trang artwork màu gốc, foreword mới của Shirow Masamune, và thư viện ảnh bên lề.
+
+Thông tin sách:
+- Tác giả & Minh họa: Shirow Masamune
+- Số trang: 352 trang (bản màu một phần)
+- Thể loại: Sci-Fi / Cyberpunk / Action / Philosophical"
+              >
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h4>
+              Ghost in the Shell - Manga Tập 1 (Bản Bìa Cứng Kỷ Niệm 35 Năm)
+            </h4>
+            <p class="price">289.000đ</p>
+          </div>
+        </div>
+
+        <!-- 14. Bocchi the Rock Novel -->
+        <div class="product-card">
+          <div class="product-img">
+            <img src="./images/Bocchi_the_Rockl.png" alt="Bocchi the Rock" />
+            <div class="product-overlay">
+              <button
+                class="btn-view"
+                onclick="openModal(this)"
+                data-name="Bocchi the Rock! - Light Novel Tập 1 (Kèm Bookmark Giới Hạn)"
+                data-price="159.000đ"
+                data-img1="./images/Bocchi_the_Rockl.png"
+                data-desc="Bocchi the Rock! — light novel chuyển thể từ manga cùng tên của Aki Hamaji. Hitori Gotou — cô gái nhút nhát tập guitar một mình suốt nhiều năm, bỗng nhiên được mời gia nhập ban nhạc Kessoku Band.
+
+Bản light novel mở rộng nhiều nội dung behind-the-scene không có trong manga, đặc biệt là nội tâm của Bocchi được khắc họa sâu hơn rất nhiều.
+
+Đặt trước nhận bookmark giới hạn in hình 4 thành viên Kessoku Band.
+
+Thông tin sách:
+- Tác giả: Aki Hamaji (dựa theo manga gốc)
+- Số trang: 240 trang | Thể loại: Slice of Life / Music / Comedy"
+              >
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h4>
+              Bocchi the Rock! - Light Novel Tập 1 (Kèm Bookmark Giới Hạn)
+            </h4>
+            <p class="price">159.000đ</p>
+          </div>
+        </div>
+
+        <!-- 15. Witch on the Holy Night -->
+        <div class="product-card">
+          <div class="product-img">
+            <img
+              src="./images/Witch on the Holy Night.jpg"
+              alt="Witch on the Holy Night"
+            />
+            <div class="product-overlay">
+              <button
+                class="btn-view"
+                onclick="openModal(this)"
+                data-name="Witch on the Holy Night - Mahou Tsukai no Yoru - Tập 1"
+                data-price="199.000đ"
+                data-img1="./images/Witch on the Holy Night.jpg"
+                data-desc="Mahou Tsukai no Yoru (魔法使いの夜) — visual novel kinh điển của TYPE-MOON nay chính thức ra bản light novel tiếng Việt. Tác giả Kinoko Nasu, minh họa Takashi Takeuchi.
+
+Câu chuyện về Aoko Aozaki — nhà phù thủy trẻ tuổi học phép thuật từ Alice Kuonji — và cuộc gặp gỡ với Soujyuro Shizuki, kẻ ngoại đạo bước vào thế giới ma thuật.
+
+Bối cảnh 1980s Nhật Bản với văn xuôi đẹp bậc nhất TYPE-MOON. Bản in có chú thích dịch thuật cẩn thận từ nhóm fan.
+
+Thông tin sách:
+- Tác giả: Kinoko Nasu | Minh họa: Takashi Takeuchi
+- Số trang: 344 trang | Thể loại: Urban Fantasy / Mystery / Slice of Life"
+              >
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h4>Witch on the Holy Night - Mahou Tsukai no Yoru - Tập 1</h4>
+            <p class="price">199.000đ</p>
+          </div>
+        </div>
+
+        <!-- 16. Uma Musume Novel -->
+        <div class="product-card">
+          <div class="product-img">
+            <img src="./images/uma.webp" alt="Uma Musume Novel" />
+            <span class="discount">-5%</span>
+            <div class="product-overlay">
+              <button
+                class="btn-view"
+                onclick="openModal(this)"
+                data-name="Uma Musume Pretty Derby - Novel Anthology Tập 1"
+                data-price="149.000đ"
+                data-img1="./images/uma.webp"
+                data-desc="Uma Musume Pretty Derby: Novel Anthology — tuyển tập truyện ngắn chính thức khai thác các câu chuyện ngoại truyện của các Uma Musume yêu thích. Tập 1 tập trung vào Tokai Teio, Rice Shower và Silence Suzuka.
+
+Mỗi câu chuyện được viết bởi tác giả khác nhau, mang giọng văn và phong cách đặc trưng riêng, tạo nên tuyển tập đa dạng và thú vị cho fan.
+
+Thông tin sách:
+- Nhiều tác giả | Minh họa: Cygames Official
+- Số trang: 268 trang
+- Thể loại: Sports / Slice of Life / Drama"
+              >
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h4>Uma Musume Pretty Derby - Novel Anthology Tập 1</h4>
+            <p class="price">149.000đ</p>
+          </div>
+        </div>
+
+        <!-- 17. Arknights Artbook -->
+        <div class="product-card">
+          <div class="product-img">
+            <img src="./images/a9.webp" alt="Arknights Artbook" />
+            <span class="discount">-10%</span>
+            <div class="product-overlay">
+              <button
+                class="btn-view"
+                onclick="openModal(this)"
+                data-name="Arknights Official Artbook Vol.1 - Rhodes Island Archives"
+                data-price="459.000đ"
+                data-img1="./images/a9.webp"
+                data-desc="Arknights Official Artbook Vol.1: Rhodes Island Archives — artbook chính thức đầu tiên của Hypergryph. Tổng hợp hơn 300 artwork màu đầy đủ từ các Operator, artwork event và concept art nội bộ chưa từng công bố.
+
+Nội dung gồm:
+- Character art toàn bộ Operator từ launch đến Chapter 8
+- Lore annotations từ đội ngũ Hypergryph
+- Concept art phác thảo ban đầu của các nhân vật chủ chốt
+- Interview với art director và lead designer
+
+Thông tin sách:
+- Publisher: Hypergryph Official
+- Số trang: 320 trang màu toàn bộ | Khổ sách: A4
+- Chất liệu: Giấy couché 170gsm, bìa cứng emboss"
+              >
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h4>Arknights Official Artbook Vol.1 - Rhodes Island Archives</h4>
+            <p class="price">459.000đ</p>
+          </div>
+        </div>
+
+        <!-- 18. Blue Archive Fanbook -->
+        <div class="product-card">
+          <div class="product-img">
+            <img src="./images/ba.webp" alt="Blue Archive Fanbook" />
+            <div class="product-overlay">
+              <button
+                class="btn-view"
+                onclick="openModal(this)"
+                data-name="Blue Archive Official Fan Book Vol.2 - Millennium Science School"
+                data-price="389.000đ"
+                data-img1="./images/ba.webp"
+                data-desc="Blue Archive Official Fan Book Vol.2 — tập trung hoàn toàn vào Millennium Science School với hơn 200 trang artwork, lore guide và mini-story.
+
+Nội dung đặc biệt:
+- Full artwork tất cả Millennium student bao gồm Aris, Yuuka, Noa, Kotama
+- Bản đồ Kivotos phiên bản mở rộng
+- Mini-novel 'Quiet After School' độc quyền cho fanbook
+- Q&A với game director Yongho Kim
+
+Thông tin sách:
+- Publisher: Nexon Korea / Yostar Official
+- Số trang: 256 trang màu toàn bộ | Khổ sách: B5"
+              >
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h4>
+              Blue Archive Official Fan Book Vol.2 - Millennium Science School
+            </h4>
+            <p class="price">389.000đ</p>
+          </div>
+        </div>
+
+        <!-- 19. The Beginning After The End -->
+        <div class="product-card">
+          <div class="product-img">
+            <img src="./images/tbate.jpg" alt="The Beginning After The End" />
+            <div class="product-overlay">
+              <button
+                class="btn-view"
+                onclick="openModal(this)"
+                data-name="The Beginning After The End - Tập 1 (Bản Việt Ngữ)"
+                data-price="209.000đ"
+                data-img1="./images/tbate.jpg"
+                data-desc="The Beginning After The End (TBATE) — tác giả TurtleMe. Vua Arthur Leywin tái sinh vào thế giới fantasy với ký ức đầy đủ, quyết tâm không lặp lại những sai lầm của kiếp trước.
+
+Một trong những web novel Hàn-Mỹ được đọc nhiều nhất toàn cầu trên Tapas. Nổi tiếng với magic system chi tiết, world-building công phu và character development xuất sắc.
+
+Thông tin sách:
+- Tác giả: TurtleMe
+- Dịch giả: Nhóm dịch TBATE-VN
+- Số trang: 356 trang | Thể loại: Isekai / Fantasy / Action"
+              >
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h4>The Beginning After The End - Tập 1 (Bản Việt Ngữ)</h4>
+            <p class="price">209.000đ</p>
+          </div>
+        </div>
+
+        <!-- 20. Fate Strange Fake LN -->
+        <div class="product-card">
+          <div class="product-img">
+            <img src="./images/fate.jpg" alt="Fate Strange Fake" />
+            <div class="product-overlay">
+              <button
+                class="btn-view"
+                onclick="openModal(this)"
+                data-name="Fate/strange Fake - Light Novel Tập 1 (Bản Bìa Cứng)"
+                data-price="229.000đ"
+                data-img1="./images/fate.jpg"
+                data-desc="Fate/strange Fake — tác giả Ryohgo Narita (tác giả Baccano!, Durarara!!), minh họa Morii Shizuki. Một Holy Grail War bất hợp pháp diễn ra tại thành phố giả tạo Snowfield, Mỹ.
+
+Không giống bất kỳ Grail War nào trong vũ trụ Fate — được viết theo phong cách crime novel với góc nhìn đa nhân vật cực kỳ độc đáo của Ryohgo Narita.
+
+Thông tin sách:
+- Tác giả: Ryohgo Narita | Minh họa: Morii Shizuki
+- Số trang: 368 trang
+- Thể loại: Fantasy / Action / Dark / Mystery
+- Series: 8 tập (đang tiến hành)"
+              >
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h4>Fate/strange Fake - Light Novel Tập 1 (Bìa Cứng)</h4>
+            <p class="price">229.000đ</p>
+          </div>
+        </div>
+
+        <!-- 21. Honkai Star Rail Artbook -->
+        <div class="product-card">
+          <div class="product-img">
+            <img src="./images/hsr.jpeg" alt="Honkai Star Rail" />
+            <span class="discount">-15%</span>
+            <div class="product-overlay">
+              <button
+                class="btn-view"
+                onclick="openModal(this)"
+                data-name="Honkai: Star Rail Official Artbook - The Express Crew Chronicles"
+                data-price="529.000đ"
+                data-img1="./images/hsr.jpeg"
+                data-desc="Honkai: Star Rail Official Artbook — The Express Crew Chronicles, artbook chính thức từ HoYoverse. Tổng hợp artwork từ launch đến phiên bản 2.0 với hơn 400 minh họa chưa từng công bố.
+
+Nội dung đặc biệt:
+- Character design sheet toàn bộ Trailblazers và NPCs chủ chốt
+- Artwork các thế giới: Jarilo-VI, The Xianzhou Luofu, Penacony
+- Behind the scenes concept art và early design
+- Developer commentary từ art team HoYoverse
+
+Thông tin sách:
+- Publisher: HoYoverse Official
+- Số trang: 400 trang màu toàn bộ | Khổ sách: A4
+- Chất liệu: Giấy couché 200gsm, bìa cứng matte laminate"
+              >
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h4>
+              Honkai: Star Rail Official Artbook - The Express Crew Chronicles
+            </h4>
+            <p class="price">529.000đ</p>
+          </div>
+        </div>
+
+        <!-- 22. Overlord Manga -->
+        <div class="product-card">
+          <div class="product-img">
+            <img src="./images/overlord-1-_manga_.jpg" alt="Overlord Manga" />
+            <div class="product-overlay">
+              <button
+                class="btn-view"
+                onclick="openModal(this)"
+                data-name="Overlord - Manga Tập 1 (Bản Màu Toàn Tập)"
+                data-price="149.000đ"
+                data-img1="./images/overlord-1-_manga_.jpg"
+                data-desc="Overlord Manga — chuyển thể manga từ light novel cùng tên, vẽ bởi Hugin Miyama. Theo sát nội dung light novel với phong cách visual sống động và chi tiết.
+
+Phiên bản bản màu toàn tập sử dụng màu sắc chính thức được giám sát bởi so-bin (illustrator LN gốc), đảm bảo màu nhân vật trung thực với thiết kế ban đầu.
+
+Thông tin sách:
+- Tác giả gốc: Kugane Maruyama
+- Vẽ manga: Hugin Miyama | Tô màu: Official
+- Số trang: 192 trang màu toàn bộ
+- Thể loại: Isekai / Fantasy / Dark Fantasy"
+              >
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h4>Overlord - Manga Tập 1 (Bản Màu Toàn Tập)</h4>
+            <p class="price">149.000đ</p>
+          </div>
+        </div>
+
+        <!-- 23. Blue Archive LN -->
+        <div class="product-card">
+          <div class="product-img">
+            <img src="./images/bas.webp" alt="Blue Archive LN" />
+            <div class="product-overlay">
+              <button
+                class="btn-view"
+                onclick="openModal(this)"
+                data-name="Blue Archive: Side Stories - Light Novel Tập 1"
+                data-price="179.000đ"
+                data-img1="./images/bas.webp"
+                data-desc="Blue Archive: Side Stories — tuyển tập light novel chính thức khám phá các câu chuyện ngoại truyện của Kivotos. Tập 1 tập trung vào Arona và những bí ẩn của Shittim Chest — nguồn gốc thực sự của hệ thống SCHALE.
+
+Nội dung gồm 3 short story độc lập:
+- 'The Blue Archive' — câu chuyện về sự hình thành của Schale
+- 'System Error' — câu chuyện từ góc nhìn của Arona
+- 'Before the Dawn' — Sensei và cuộc gặp gỡ đầu tiên
+
+Thông tin sách:
+- Nhiều tác giả | Giám sát: Nexon Korea
+- Số trang: 272 trang | Thể loại: School Life / Fantasy / Slice of Life"
+              >
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h4>Blue Archive: Side Stories - Light Novel Tập 1</h4>
+            <p class="price">179.000đ</p>
+          </div>
+        </div>
+
+        <!-- 24. Bookmark Set -->
+        <div class="product-card">
+          <div class="product-img">
+            <img src="./images/bm.jpg" alt="Bookmark Set" />
+            <span class="discount">-5%</span>
+            <div class="product-overlay">
+              <button
+                class="btn-view"
+                onclick="openModal(this)"
+                data-name="Bookmark Holographic Set - Isekai Collection (10 cái)"
+                data-price="89.000đ"
+                data-img1="./images/bm.jpg"
+                data-desc="Bộ bookmark holographic 10 cái chủ đề Isekai Collection — thiết kế độc quyền Z-BookStore. Mỗi bookmark in hình nhân vật từ các bộ light novel isekai nổi tiếng với hiệu ứng holographic ánh sáng 7 màu.
+
+Danh sách nhân vật trong set:
+Ainz (Overlord), Subaru & Emilia (Re:Zero), Kazuma (KonoSuba), Rudeus (Mushoku Tensei), Rimuru (Tensura), Naofumi (Shield Hero), Kirito (SAO), Ayanokouji (CotE), Jin-Woo (Solo Leveling), Dokja (ORV)
+
+Thông tin sản phẩm:
+- Chất liệu: PET holographic cao cấp, dày 0.3mm
+- Kích thước: 5 x 15 cm mỗi cái
+- Đi kèm túi OPP bảo quản riêng từng cái"
+              >
+                <i class="fa-solid fa-magnifying-glass"></i>
+              </button>
+            </div>
+          </div>
+          <div class="product-info">
+            <h4>Bookmark Holographic Set - Isekai Collection (10 cái)</h4>
+            <p class="price">89.000đ</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="list-buttonNext">
+        <button class="buttonNext">1</button>
+        <button class="buttonNext">2</button>
+        <button class="buttonNext">3</button>
+      </div>
+    </main>
+
+    <!------------------------------------------------------------>
+    <!-- FOOTER -->
+    <!------------------------------------------------------------>
+    <footer>
+      <div class="footer-main">
+        <div class="footer-col">
+          <h4>Giới thiệu về Z-BookStore</h4>
+          <ul>
+            <li><a href="#">Giới thiệu</a></li>
+            <li><a href="#">Liên hệ hợp tác</a></li>
+            <li><a href="#">Tin tức sách</a></li>
+            <li><a href="#">Tuyển dụng</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Hỗ trợ khách hàng</h4>
+          <ul>
+            <li><a href="#">Tra cứu đơn hàng</a></li>
+            <li><a href="#">Hướng dẫn mua hàng</a></li>
+            <li><a href="#">Hướng dẫn thanh toán</a></li>
+            <li><a href="#">Hướng dẫn đặt trước (Pre-order)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Chính sách</h4>
+          <ul>
+            <li><a href="#">Quy định chung</a></li>
+            <li><a href="#">Chính sách vận chuyển</a></li>
+            <li><a href="#">Chính sách bảo mật</a></li>
+            <li><a href="#">Chính sách kiểm hàng</a></li>
+            <li><a href="#">Chính sách đổi trả</a></li>
+            <li><a href="#">Chính sách thanh toán</a></li>
+            <li><a href="#">Chính sách Pre-order</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Thông tin khuyến mãi</h4>
+          <ul>
+            <li><a href="#">Khuyến mãi đang diễn ra</a></li>
+            <li><a href="#">Combo tiết kiệm</a></li>
+            <li><a href="#">Sách mới ra mắt</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <hr class="footer-KeNgang" />
+
+      <div class="footer-bottom">
+        <div class="footer-contact">
+          <h4>Thông tin liên hệ</h4>
+          <p>
+            <strong>CƠ SỞ 1:</strong> 192 Cao Lỗ - Phường Chánh Hưng - TP.HCM
+          </p>
+          <p>
+            <strong>CƠ SỞ 2:</strong> 180 Cao Lỗ - Phường Chánh Hưng - TP.HCM
+          </p>
+          <p>
+            Email:
+            <a href="mailto:z-bookstore.vn@gmail.com"
+              >z-bookstore.vn@gmail.com</a
+            >
+          </p>
+          <p><strong>Hotline 1:</strong> 0817.050.628</p>
+          <p><strong>Hotline 2:</strong> 0758.8149.205</p>
+        </div>
+
+        <div class="footer-social">
+          <h4>Kết nối với chúng tôi</h4>
+          <div class="social-icons">
+            <a
+              href="https://www.facebook.com/TranLeGiaHuy.Zuno/"
+              class="facebook"
+              aria-label="Facebook"
+            >
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a
+              href="https://x.com/Kibishikitai"
+              class="twitter"
+              aria-label="Twitter"
+            >
+              <i class="fa-brands fa-x-twitter"></i>
+            </a>
+            <a
+              href="https://www.instagram.com/zuno1712/"
+              class="instagram"
+              aria-label="Instagram"
+            >
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a
+              href="https://www.youtube.com/@Zuno1712"
+              class="youtube"
+              aria-label="YouTube"
+            >
+              <i class="fab fa-youtube"></i>
+            </a>
+            <a
+              href="https://shopee.sg/user/account/profile"
+              class="shopee"
+              aria-label="Shopee"
+            >
+              <i class="fas fa-store"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-business">
+          <div class="footer-business-inner">
+            <img
+              src="./images/Z_Bookstore_Logo.png"
+              alt="Z-BookStore Logo"
+              class="footer-business-logo"
+            />
+            <div class="footer-business-info">
+              <h4>HỘ KINH DOANH Z-BOOKSTORE</h4>
+              <ul>
+                <li>
+                  GIẤY CHỨNG NHẬN ĐĂNG KÝ HỘ KINH DOANH<br />Số 01K8035445 cấp
+                  ngày 18/10/2024<br />Tại UBND QUẬN NAM TỪ LIÊM
+                </li>
+                <li>MST: 8717131113</li>
+              </ul>
+            </div>
+          </div>
+          <div class="footer-certified">
+            <img
+              src="./images/Thông Báo bộ.jpg"
+              alt="Đã thông báo Bộ Công Thương"
+            />
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-copyright">
+        Bản quyền thuộc về Z-BookStore © 2025 — Open a World of Stories
+      </div>
+    </footer>
+
+    <!------------------------------------------------------------>
+    <!-- MODAL XEM SẢN PHẨM -->
+    <!------------------------------------------------------------>
+
+    <div class="modal" id="productModal">
+      <div class="modal-content">
+        <span class="close" onclick="closeModal()">x</span>
+
+        <!-- LEFT -->
+        <div class="modal-left">
+          <button class="nav prev" onclick="changeSlide(-1)">
+            <i class="fa-solid fa-arrow-left"></i>
+          </button>
+          <img id="modal-img" src="" />
+          <button class="nav next" onclick="changeSlide(1)">
+            <i class="fa-solid fa-arrow-right"></i>
+          </button>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="modal-right">
+          <h2 id="modal-name"></h2>
+          <p class="modal-price" id="modal-price"></p>
+          <div class="modal-desc" id="modal-desc"></div>
+          <button class="add-cart" onclick="addToCartFromModal()">
+            THÊM VÀO GIỎ HÀNG
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <script src="./js/product.js"></script>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
